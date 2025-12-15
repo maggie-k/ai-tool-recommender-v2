@@ -4,7 +4,7 @@ import pandas as pd
 def create_app():
 	app= Flask(__name__)
 
-	app.config['SECRET_KEY']= 'AI'
+	# <set app key>
 
 	app.df = pd.read_csv("data/ai_tools.csv")
 
